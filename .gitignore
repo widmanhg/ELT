@@ -1,0 +1,18 @@
+# Environment variables
+.env
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Logs
+logs/
+*.log
+
+
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+
+# Docker
+*.pid
